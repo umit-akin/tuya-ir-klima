@@ -1,0 +1,15 @@
+{
+  "domain": "tuya_ir_klima",
+  "name": "Tuya IR Klima",
+  "after_dependencies": ["tuya"],
+  "codeowners": ["@umit-akin"],
+  "config_flow": true,
+  "dependencies": ["websocket_api"],
+  "documentation": "https://github.com/umit-akin/tuya-ir-klima",
+  "integration_type": "hub",
+  "iot_class": "cloud_push",
+  "issue_tracker": "https://github.com/umit-akin/tuya-ir-klima/issues",
+  "requirements": [],
+  "single_config_entry": true,
+  "version": "1.0.0"
+}
