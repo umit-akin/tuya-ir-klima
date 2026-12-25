@@ -1,0 +1,11 @@
+{
+  "title": "Tuya IR Klima",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Tuya IR Klima",
+        "description": "Uses the air conditioner remotes of your Tuya infrared blasters through Home Assistant's existing Tuya session. Match the rooms in the card's developer menu."
+      }
+    }
+  }
+}

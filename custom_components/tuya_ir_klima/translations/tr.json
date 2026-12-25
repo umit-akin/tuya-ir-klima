@@ -1,0 +1,11 @@
+{
+  "title": "Tuya IR Klima",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Tuya IR Klima",
+        "description": "Tuya kızılötesi vericilerindeki klima kumandaları, Home Assistant'ın mevcut Tuya oturumu üzerinden kullanılır. Odaları klima kartının Geliştirici menüsünden eşleştirin."
+      }
+    }
+  }
+}
